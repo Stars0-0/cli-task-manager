@@ -13,7 +13,6 @@ def show_menu():
     print("4. Delete Task")
     print("5. Exit")
     
-    
 def save_tasks(tasks):
     with open(FILENAME, "w") as f:
         json.dump(tasks, f)
@@ -81,4 +80,5 @@ def main():
             break
         else:
             print("Invalid choice. Please try again.")
-    
+
+main()
